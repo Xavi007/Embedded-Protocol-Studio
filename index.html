@@ -1007,6 +1007,89 @@ body{padding:28px 20px 60px;}
 #panel-mibspi .compare-card.mibspi h4 {color:var(--green);}
 #panel-mibspi .compare-card ul {margin:0;padding-left:18px;font-size:12px;color:var(--ink-dim);line-height:1.9;}
 #panel-mibspi .compare-card ul li b {color:var(--ink);font-weight:500;}
+/* ===== MIL-STD-1553B ===== */
+#panel-mil1553 body {padding:28px 20px 60px;}
+#panel-mil1553 .wrap {max-width:960px;margin:0 auto;}
+#panel-mil1553 h1 {font-family:'Space Grotesk',sans-serif;font-weight:700;font-size:28px;letter-spacing:0.5px;margin:0 0 4px;color:var(--ink);}
+#panel-mil1553 .subtitle {color:var(--ink-dim);font-size:13px;margin:0 0 28px;letter-spacing:0.3px;}
+#panel-mil1553 .subtitle b {color:var(--green);font-weight:500;}
+#panel-mil1553 .panel {background:var(--panel);border:1px solid var(--border);border-radius:10px;padding:18px 20px;margin-bottom:18px;}
+#panel-mil1553 .panel-title {font-family:'Space Grotesk',sans-serif;font-size:13px;font-weight:500;color:var(--ink-dim);text-transform:uppercase;letter-spacing:1.2px;margin:0 0 14px;}
+#panel-mil1553 .controls {display:flex;flex-wrap:wrap;gap:18px;align-items:flex-end;}
+#panel-mil1553 .field {display:flex;flex-direction:column;gap:6px;}
+#panel-mil1553 .field label {font-size:11px;color:var(--ink-dim);text-transform:uppercase;letter-spacing:0.8px;}
+#panel-mil1553 select {background:var(--panel-2);border:1px solid var(--border);color:var(--green);font-family:'JetBrains Mono',monospace;font-size:14px;padding:8px 10px;border-radius:6px;outline:none;min-width:210px;}
+#panel-mil1553 .toggle-group {display:flex;border:1px solid var(--border);border-radius:6px;overflow:hidden;}
+#panel-mil1553 .toggle-group button {background:var(--panel-2);color:var(--ink-dim);border:none;padding:8px 16px;font-family:'JetBrains Mono',monospace;font-size:13px;cursor:pointer;transition:background .15s, color .15s;}
+#panel-mil1553 .toggle-group button.active {background:var(--green-dim);color:#fff;}
+#panel-mil1553 .toggle-group button+button {border-left:1px solid var(--border);}
+#panel-mil1553 .checkbox-field {display:flex;align-items:center;gap:8px;}
+#panel-mil1553 .checkbox-field input {accent-color:var(--coral);width:16px;height:16px;}
+#panel-mil1553 .checkbox-field label {font-size:11px;color:var(--ink-dim);text-transform:uppercase;letter-spacing:0.8px;cursor:pointer;}
+#panel-mil1553 .send-btn {background:var(--green);color:#04150c;border:none;font-family:'Space Grotesk',sans-serif;font-weight:700;font-size:13px;letter-spacing:0.5px;padding:10px 18px;border-radius:6px;cursor:pointer;}
+#panel-mil1553 .send-btn:hover {filter:brightness(1.12);}
+#panel-mil1553 .send-btn:active {transform:translateY(1px);}
+#panel-mil1553 .stat-row {display:flex;gap:10px;margin-top:14px;flex-wrap:wrap;}
+#panel-mil1553 .stat-chip {background:var(--panel-2);border:1px solid var(--border);border-radius:6px;padding:8px 14px;display:flex;flex-direction:column;gap:2px;min-width:110px;}
+#panel-mil1553 .stat-chip .l {font-size:10px;color:var(--ink-dim);text-transform:uppercase;letter-spacing:0.6px;}
+#panel-mil1553 .stat-chip .v {font-size:15px;color:var(--amber);font-weight:500;}
+#panel-mil1553 .stat-chip.warn .v {color:var(--coral);}
+#panel-mil1553 .frame-strip {display:flex;gap:3px;overflow-x:auto;padding-bottom:6px;flex-wrap:wrap;}
+#panel-mil1553 .bit-box {min-width:130px;text-align:center;padding:8px 6px;border-radius:5px;font-size:10.5px;border:1px solid transparent;white-space:nowrap;}
+#panel-mil1553 .bit-box .val {font-size:12px;font-weight:700;display:block;}
+#panel-mil1553 .bit-box .dt {display:block;font-size:9px;color:inherit;opacity:0.75;margin-top:2px;}
+#panel-mil1553 .bit-box.bc {background:var(--green);color:#04150c;border-color:var(--green-dim);}
+#panel-mil1553 .bit-box.bc .val {color:#04150c;}
+#panel-mil1553 .bit-box.rt1 {background:var(--cyan);color:#052235;border-color:var(--cyan-dim);}
+#panel-mil1553 .bit-box.rt1 .val {color:#052235;}
+#panel-mil1553 .bit-box.rt2 {background:var(--violet);color:#1b0730;border-color:var(--violet-dim);}
+#panel-mil1553 .bit-box.rt2 .val {color:#1b0730;}
+#panel-mil1553 .bit-box.fault {background:var(--coral);color:#33040c;border-color:var(--coral-dim);}
+#panel-mil1553 .bit-box.fault .val {color:#33040c;}
+#panel-mil1553 .bit-box.active {outline:2px solid #fff;outline-offset:1px;box-shadow:0 0 14px rgba(255,255,255,0.6);}
+#panel-mil1553 .frame-legend {display:flex;gap:14px;margin-top:10px;font-size:10.5px;color:var(--ink-dim);flex-wrap:wrap;}
+#panel-mil1553 .frame-legend span {display:inline-flex;align-items:center;gap:6px;}
+#panel-mil1553 .swatch {width:10px;height:10px;border-radius:3px;display:inline-block;}
+#panel-mil1553 canvas {display:block;width:100%;background:var(--panel-2);border-radius:8px;border:1px solid var(--border);}
+#panel-mil1553 .scope-wrap {position:relative;}
+#panel-mil1553 .scope-labels {display:flex;justify-content:space-between;font-size:11px;color:var(--ink-dim);margin-top:8px;}
+#panel-mil1553 .note {font-size:12.5px;color:var(--ink-dim);line-height:1.6;margin-top:14px;padding-top:14px;border-top:1px dashed var(--border);}
+#panel-mil1553 .note b {color:var(--ink);font-weight:500;}
+#panel-mil1553 .note.warn {color:var(--coral);}
+#panel-mil1553 footer {text-align:center;color:var(--ink-dim);font-size:11px;margin-top:30px;letter-spacing:0.4px;}
+#panel-mil1553 .hw-wrap {width:100%;}
+#panel-mil1553 .hw-wrap svg {width:100%;height:auto;display:block;}
+#panel-mil1553 .hw-box {fill:var(--panel-2);stroke:var(--border);stroke-width:1.5;}
+#panel-mil1553 .hw-box.active-rt {stroke:var(--coral);filter:drop-shadow(0 0 6px rgba(255,84,112,0.5));}
+#panel-mil1553 .hw-label {fill:var(--ink);font-family:'Space Grotesk',sans-serif;font-size:13px;font-weight:700;}
+#panel-mil1553 .hw-sub {fill:var(--ink-dim);font-size:9.5px;font-family:'JetBrains Mono',monospace;}
+#panel-mil1553 .wire {fill:none;stroke-width:2.5;stroke-linecap:round;}
+#panel-mil1553 .wire.busa {stroke:var(--green);}
+#panel-mil1553 .wire.busb {stroke:var(--cyan);}
+#panel-mil1553 .wire.flow {stroke-dasharray:6 8;animation:flowmove 0.9s linear infinite;}
+#panel-mil1553 .tag-row {display:flex;gap:8px;flex-wrap:wrap;margin-top:6px;}
+#panel-mil1553 .tag-chip {background:var(--panel-2);border:1px solid var(--border);border-radius:20px;padding:6px 13px;font-size:11px;color:var(--ink-dim);}
+#panel-mil1553 .tag-chip b {color:var(--green);font-weight:500;}
+#panel-mil1553 .app-chip {background:var(--panel-2);border:1px solid var(--border);border-radius:8px;padding:8px 12px;font-size:12px;color:var(--ink);text-align:center;}
+#panel-mil1553 .app-grid {display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:8px;margin-top:4px;}
+#panel-mil1553 .word-diagram {display:flex;width:100%;border-radius:6px;overflow:hidden;margin-top:6px;font-family:'JetBrains Mono',monospace;}
+#panel-mil1553 .word-seg {padding:14px 4px;text-align:center;font-size:11px;color:#04150c;font-weight:700;}
+#panel-mil1553 .word-seg .sub {display:block;font-weight:400;font-size:9.5px;margin-top:3px;opacity:0.8;}
+#panel-mil1553 .word-seg.sync {background:var(--gold);flex:3;}
+#panel-mil1553 .word-seg.info {background:var(--green);flex:16;}
+#panel-mil1553 .word-seg.parity {background:var(--coral);color:#fff;flex:1;}
+#panel-mil1553 .status-bits {display:grid;grid-template-columns:repeat(8,1fr);gap:4px;margin-top:6px;}
+#panel-mil1553 .status-bits .sb {background:var(--panel-2);border:1px solid var(--border);border-radius:6px;padding:8px 4px;text-align:center;font-size:9.5px;color:var(--ink-dim);}
+#panel-mil1553 .status-bits .sb b {display:block;font-size:11px;color:var(--ink);margin-bottom:3px;}
+#panel-mil1553 .status-bits .sb.srq {background:var(--coral);border-color:var(--coral-dim);}
+#panel-mil1553 .status-bits .sb.srq b, #panel-mil1553 .status-bits .sb.srq {color:#fff;}
+#panel-mil1553 .compare-grid {display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:14px;}
+#panel-mil1553 .compare-card {background:var(--panel-2);border:1px solid var(--border);border-radius:8px;padding:14px 16px;}
+#panel-mil1553 .compare-card h4 {margin:0 0 10px;font-family:'Space Grotesk',sans-serif;font-size:14px;color:var(--ink);}
+#panel-mil1553 .compare-card.xfmr h4 {color:var(--green);}
+#panel-mil1553 .compare-card.direct h4 {color:var(--cyan);}
+#panel-mil1553 .compare-card ul {margin:0;padding-left:18px;font-size:12px;color:var(--ink-dim);line-height:1.9;}
+#panel-mil1553 .compare-card ul li b {color:var(--ink);font-weight:500;}
 </style>
 </head>
 <body>
@@ -1028,6 +1111,7 @@ body{padding:28px 20px 60px;}
 <button class="proto-tab-btn" data-target="panel-http">HTTP / HTTPS</button>
 <button class="proto-tab-btn" data-target="panel-arinc739">ARINC 739 / MCDU</button>
 <button class="proto-tab-btn" data-target="panel-mibspi">MibSPI</button>
+<button class="proto-tab-btn" data-target="panel-mil1553">MIL-STD-1553B</button>
 </div>
 
 
@@ -2618,6 +2702,192 @@ several independent transfers — no CPU byte-pushing required.</p>
 
 
 <footer>MISO values here are a simulated echo (bitwise NOT of the TX byte) purely to illustrate the waveform — a real slave's reply depends on the device. Buffer numbers, RAM depth, and timing are illustrative of the Hercules/TMS570-class MibSPI module, not a specific part's register map.</footer>
+</div>
+<div class="wrap proto-panel" id="panel-mil1553">
+
+
+<h1>MIL-STD-1553B — bus scope</h1>
+<p class="subtitle">A dual-redundant, command/response bus for avionics: one <b>Bus Controller</b> owns the schedule, up to <b>31 Remote Terminals</b> only ever speak when spoken to. Pick a transaction type, hit <b>run</b>, and watch it play out.</p>
+
+
+<div class="panel">
+  <div class="panel-title">How the bus works — live block diagram</div>
+  <p class="note" style="margin-top:0;padding-top:0;border-top:none;">
+    The cable itself is <b>dual-redundant</b> — Bus A and Bus B carry identical traffic, and the BC picks one
+    at a time, falling back to the other on failure. An optional <b>Bus Monitor</b> taps the bus passively for
+    logging and never transmits.
+  </p>
+  <div class="hw-wrap">
+    <svg id="mil1553_hwDiagram" viewBox="0 0 800 250">
+      <path class="wire busa flow" d="M40,60 H760"/>
+      <path class="wire busb flow" d="M40,100 H760"/>
+      <text class="hw-sub" x="46" y="50" fill="var(--green)">BUS A — PRIMARY</text>
+      <text class="hw-sub" x="46" y="120" fill="var(--cyan)">BUS B — REDUNDANT</text>
+
+
+      <rect class="hw-box" x="30" y="150" width="150" height="70" rx="8"/>
+      <text class="hw-label" x="105" y="182" text-anchor="middle">BC</text>
+      <text class="hw-sub" x="105" y="198" text-anchor="middle">bus controller</text>
+      <path class="wire busa" d="M105,150 V80"/>
+
+
+      <rect class="hw-box" id="mil1553_rt1Box" x="230" y="150" width="130" height="70" rx="8"/>
+      <text class="hw-label" x="295" y="182" text-anchor="middle">RT 01</text>
+      <text class="hw-sub" x="295" y="198" text-anchor="middle">addr 00001</text>
+      <path class="wire busa" d="M295,150 V80"/>
+
+
+      <rect class="hw-box" id="mil1553_rt2Box" x="410" y="150" width="130" height="70" rx="8"/>
+      <text class="hw-label" x="475" y="182" text-anchor="middle">RT 02</text>
+      <text class="hw-sub" x="475" y="198" text-anchor="middle">addr 00010</text>
+      <path class="wire busa" d="M475,150 V80"/>
+
+
+      <rect class="hw-box" x="600" y="150" width="160" height="70" rx="8"/>
+      <text class="hw-label" x="680" y="182" text-anchor="middle">BUS MONITOR</text>
+      <text class="hw-sub" x="680" y="198" text-anchor="middle">passive — never transmits</text>
+      <path class="wire" style="stroke:var(--gray)" d="M680,150 V100"/>
+    </svg>
+  </div>
+  <div class="tag-row">
+    <span class="tag-chip"><b>1 Mbps</b> · Manchester II biphase</span>
+    <span class="tag-chip"><b>20-bit</b> word length</span>
+    <span class="tag-chip">Up to <b>31</b> remote terminals (addr 0–30, 31 = broadcast)</span>
+    <span class="tag-chip">Up to <b>32</b> data words per message</span>
+    <span class="tag-chip">Standardized <b>1978</b>, revised <b>1980</b></span>
+  </div>
+</div>
+
+
+<div class="panel">
+  <div class="panel-title">Where MIL-STD-1553B shows up</div>
+  <div class="app-grid">
+    <div class="app-chip">Military aircraft avionics buses</div>
+    <div class="app-chip">Flight control / stores management</div>
+    <div class="app-chip">Spacecraft &amp; satellite buses</div>
+    <div class="app-chip">Weapons interface buses</div>
+    <div class="app-chip">Legacy fly-by-wire systems</div>
+    <div class="app-chip">Test &amp; ground support equipment</div>
+  </div>
+</div>
+
+
+<div class="panel">
+  <div class="panel-title">Word format — 20 bits, Manchester II, 1 Mbps</div>
+  <p class="note" style="margin-top:0;padding-top:0;border-top:none;">
+    Every word on the bus — command, data, or status — shares the same 20-bit envelope: a 3-bit sync pattern
+    (unique, not valid Manchester data, so a receiver can always find word boundaries), 16 bits of information,
+    and 1 odd-parity bit.
+  </p>
+  <div class="word-diagram">
+    <div class="word-seg sync">SYNC<span class="sub">3 bits</span></div>
+    <div class="word-seg info">INFORMATION<span class="sub">16 bits</span></div>
+    <div class="word-seg parity">P<span class="sub">odd</span></div>
+  </div>
+  <table class="buf-table" style="margin-top:14px;">
+    <thead><tr><th>Word type</th><th>Sent by</th><th>Purpose</th></tr></thead>
+    <tbody>
+      <tr><td>Command word</td><td>BC</td><td>RT address, T/R bit, subaddress/mode field, word count</td></tr>
+      <tr><td>Data word</td><td>BC or RT</td><td>16-bit payload</td></tr>
+      <tr><td>Status word</td><td>RT</td><td>Errors, busy state, service request flag</td></tr>
+    </tbody>
+  </table>
+</div>
+
+
+<div class="panel">
+  <div class="panel-title">Run a transaction</div>
+  <div class="controls">
+    <div class="field">
+      <label>Transaction type</label>
+      <select id="mil1553_scenarioSelect">
+        <option value="bcrt" selected>BC → RT (receive command)</option>
+        <option value="rtbc">RT → BC (transmit command)</option>
+        <option value="rtrt">RT → RT</option>
+        <option value="mode">Mode code (no data)</option>
+      </select>
+    </div>
+    <div class="field checkbox-field">
+      <input type="checkbox" id="mil1553_faultToggle">
+      <label for="mil1553_faultToggle">Simulate no response (fault)</label>
+    </div>
+    <div class="field">
+      <button class="send-btn" id="mil1553_sendBtn">▶ Run</button>
+    </div>
+  </div>
+  <div class="stat-row" id="mil1553_statRow"></div>
+</div>
+
+
+<div class="panel">
+  <div class="panel-title">Word-by-word breakdown</div>
+  <div class="frame-strip" id="mil1553_frameStrip"></div>
+  <div class="frame-legend">
+    <span><i class="swatch" style="background:var(--green)"></i>Bus Controller</span>
+    <span><i class="swatch" style="background:var(--cyan)"></i>Remote Terminal 01</span>
+    <span><i class="swatch" style="background:var(--violet)"></i>Remote Terminal 02</span>
+    <span><i class="swatch" style="background:var(--coral)"></i>no-response fault</span>
+  </div>
+</div>
+
+
+<div class="panel">
+  <div class="panel-title">Sequence timeline — BC · RT01 · RT02</div>
+  <div class="scope-wrap">
+    <canvas id="mil1553_scope" width="1600" height="260"></canvas>
+  </div>
+  <div class="scope-labels"><span>◀ time</span><span id="mil1553_byteReadout" style="color:var(--green)"></span></div>
+</div>
+
+
+<div class="panel">
+  <div class="panel-title">Status word &amp; service request</div>
+  <p class="note" style="margin-top:0;padding-top:0;border-top:none;">
+    Bit 8 of the status word is the <b>Service Request</b> flag. An RT can never interrupt the bus on its own —
+    it can only set SRQ=1 on its next scheduled status word. The BC decides whether and when to act, typically
+    by issuing a <b>Transmit Vector Word</b> mode code. The core rule never breaks: the BC is always in control.
+  </p>
+  <div class="status-bits">
+    <div class="sb"><b>1–5</b>RT address</div>
+    <div class="sb"><b>6</b>message error</div>
+    <div class="sb"><b>7</b>instrumentation</div>
+    <div class="sb srq"><b>8</b>SRQ</div>
+    <div class="sb"><b>9</b>reserved</div>
+    <div class="sb"><b>10</b>broadcast recv'd</div>
+    <div class="sb"><b>11</b>busy</div>
+    <div class="sb"><b>12</b>subsystem flag</div>
+    <div class="sb"><b>13</b>dynamic bus ctrl accept</div>
+    <div class="sb"><b>14</b>terminal flag</div>
+  </div>
+</div>
+
+
+<div class="panel">
+  <div class="panel-title">Timing reference</div>
+  <div class="compare-grid">
+    <div class="compare-card xfmr">
+      <h4>On-bus timing</h4>
+      <ul>
+        <li><b>1 µs</b> per bit (1 Mbps Manchester II)</li>
+        <li><b>20 µs</b> per word (20 bits × 1 µs)</li>
+        <li><b>4–12 µs</b> — RT response time after last data bit of a command</li>
+        <li><b>≥4 µs</b> — minimum gap between messages on the bus</li>
+        <li><b>~14 ms max</b> — no-response timeout before BC logs the RT as failed</li>
+      </ul>
+    </div>
+    <div class="compare-card direct">
+      <h4>Stubbing — tapping into the bus</h4>
+      <ul>
+        <li><b>Transformer-coupled</b> — up to 20 ft (6 m), full galvanic isolation, needs a coupler box</li>
+        <li><b>Direct-coupled</b> — up to 1 ft (30 cm), isolation resistors only, a terminal fault can affect the main bus</li>
+        <li>Length limits keep impedance mismatch small enough that reflections don't corrupt the Manchester waveform for other terminals</li>
+      </ul>
+    </div>
+  </div>
+</div>
+
+
+<footer>Simulated demo endpoints for teaching purposes — compiled from MIL-STD-1553B and reference notes at xavierdias08.github.io/mil1553b-reference. Word contents and exact addresses are illustrative, not a live bus capture.</footer>
 </div>
 
 
@@ -5931,6 +6201,227 @@ buildWaveform();
 renderStrip();
 updateStats();
 renderFrame(totalWidth);
+requestAnimationFrame(loop);
+
+
+})();
+// ===== MIL-STD-1553B =====
+(function(){
+
+
+const scenarioSelect = document.getElementById('mil1553_scenarioSelect');
+const faultToggle = document.getElementById('mil1553_faultToggle');
+const sendBtn = document.getElementById('mil1553_sendBtn');
+const statRow = document.getElementById('mil1553_statRow');
+const frameStrip = document.getElementById('mil1553_frameStrip');
+const byteReadout = document.getElementById('mil1553_byteReadout');
+const canvas = document.getElementById('mil1553_scope');
+const ctx = canvas.getContext('2d');
+const rt1Box = document.getElementById('mil1553_rt1Box');
+const rt2Box = document.getElementById('mil1553_rt2Box');
+
+
+const COL = { green:'#39ff8f', cyan:'#5ec8ff', violet:'#c792ff', coral:'#ff5470' };
+let events = [];
+const eventDurationMs = 620;
+let playing = false, playStartTime = 0;
+
+
+const SCENARIOS = {
+  bcrt: {
+    label: 'BC → RT (receive command)',
+    normal: [
+      {from:'bc', to:'rt1', role:'COMMAND WORD · receive, subaddr, WC', dt:'BC initiates — no RT ever speaks first'},
+      {from:'bc', to:'rt1', role:'DATA WORD(S) · 1–32 words', dt:'follow the command with no gap'},
+      {from:'rt1', to:'bc', role:'STATUS WORD', dt:'4–12 µs after the last data word'}
+    ],
+    fault: [
+      {from:'bc', to:'rt1', role:'COMMAND WORD · receive, subaddr, WC', dt:'t = 0'},
+      {from:'bc', to:'rt1', role:'DATA WORD(S)', dt:'follow with no gap'},
+      {from:'rt1', to:'bc', role:'no status word received', dt:'~14 ms — BC declares RT failed', cls:'fault'}
+    ]
+  },
+  rtbc: {
+    label: 'RT → BC (transmit command)',
+    normal: [
+      {from:'bc', to:'rt1', role:'COMMAND WORD · transmit, subaddr, WC', dt:'BC initiates'},
+      {from:'rt1', to:'bc', role:'STATUS WORD', dt:'4–12 µs after the command'},
+      {from:'rt1', to:'bc', role:'DATA WORD(S) · 1–32 words', dt:'follow the status word with no gap'}
+    ],
+    fault: [
+      {from:'bc', to:'rt1', role:'COMMAND WORD · transmit, subaddr, WC', dt:'t = 0'},
+      {from:'rt1', to:'bc', role:'no status word received', dt:'~14 ms — BC declares RT failed', cls:'fault'}
+    ]
+  },
+  rtrt: {
+    label: 'RT → RT',
+    normal: [
+      {from:'bc', to:'rt1', role:'RECEIVE COMMAND · to RT01', dt:'BC tells RT01 to receive'},
+      {from:'bc', to:'rt2', role:'TRANSMIT COMMAND · to RT02', dt:'sent immediately after, back-to-back'},
+      {from:'rt2', to:'rt1', role:'DATA WORD(S) · RT02 → RT01 directly', dt:'4–12 µs after the 2nd command'},
+      {from:'rt1', to:'bc', role:'STATUS WORD · from the receiver, RT01', dt:'closes the transaction'}
+    ],
+    fault: [
+      {from:'bc', to:'rt1', role:'RECEIVE COMMAND · to RT01', dt:'t = 0'},
+      {from:'bc', to:'rt2', role:'TRANSMIT COMMAND · to RT02', dt:'back-to-back'},
+      {from:'rt2', to:'rt1', role:'RT02 never responds', dt:'~14 ms — BC times out', cls:'fault'}
+    ]
+  },
+  mode: {
+    label: 'Mode code (bus management, no data)',
+    normal: [
+      {from:'bc', to:'rt1', role:'MODE COMMAND · e.g. "Transmit BIT Word"', dt:'subaddr/mode field = 11111'},
+      {from:'rt1', to:'bc', role:'STATUS WORD', dt:'4–12 µs after the command'},
+      {from:'rt1', to:'bc', role:'DATA WORD · BIT word (mode codes that carry data only)', dt:'follows status word, no gap'}
+    ],
+    fault: [
+      {from:'bc', to:'rt1', role:'MODE COMMAND', dt:'t = 0'},
+      {from:'rt1', to:'bc', role:'no status word received', dt:'~14 ms — BC declares RT failed', cls:'fault'}
+    ]
+  }
+};
+
+
+function cellClass(e){
+  if(e.cls==='fault') return 'fault';
+  if(e.from==='bc') return 'bc';
+  if(e.from==='rt1') return 'rt1';
+  return 'rt2';
+}
+
+
+function buildEvents(){
+  const s = SCENARIOS[scenarioSelect.value];
+  events = (faultToggle.checked ? s.fault : s.normal).map(e=>({...e}));
+  renderStrip();
+  const usesRt2 = events.some(e=>e.from==='rt2'||e.to==='rt2');
+  rt1Box.classList.add('active-rt');
+  rt2Box.classList.toggle('active-rt', usesRt2);
+}
+
+
+function renderStrip(){
+  frameStrip.innerHTML = '';
+  events.forEach((e,idx)=>{
+    const div = document.createElement('div');
+    div.className = 'bit-box ' + cellClass(e);
+    div.dataset.idx = idx;
+    const arrow = e.from.toUpperCase() + ' → ' + e.to.toUpperCase();
+    div.innerHTML = `<span class="val">${arrow}</span>${e.role}<span class="dt">${e.dt}</span>`;
+    frameStrip.appendChild(div);
+  });
+}
+
+
+function updateStats(){
+  const total = events.length;
+  const faulted = events.some(e=>e.cls==='fault');
+  const words = events.reduce((n,e)=> n + (e.role.includes('DATA WORD(S)')?1:1), 0);
+  statRow.innerHTML =
+    `<div class="stat-chip"><span class="l">Bus words</span><span class="v">${total}+</span></div>`+
+    `<div class="stat-chip${faulted?' warn':''}"><span class="l">Outcome</span><span class="v">${faulted?'no-response fault':'success'}</span></div>`+
+    `<div class="stat-chip"><span class="l">RT response window</span><span class="v">4–12 µs</span></div>`+
+    `<div class="stat-chip"><span class="l">Word length</span><span class="v">20 bits</span></div>`;
+}
+
+
+// ---- canvas ----
+const W = canvas.width, H = canvas.height;
+const railY = { bc:H*0.22, rt1:H*0.52, rt2:H*0.82 };
+const spacing = 200, startX = 110;
+function xFor(i){ return startX + i*spacing; }
+
+
+function drawGrid(){
+  ctx.clearRect(0,0,W,H);
+  ctx.strokeStyle = 'rgba(120,255,170,0.06)';
+  ctx.lineWidth = 1;
+  for(let x=0;x<W;x+=40){ ctx.beginPath();ctx.moveTo(x,0);ctx.lineTo(x,H);ctx.stroke(); }
+  ctx.strokeStyle = 'rgba(120,255,170,0.16)';
+  [railY.bc, railY.rt1, railY.rt2].forEach(y=>{ ctx.beginPath();ctx.moveTo(0,y);ctx.lineTo(W,y);ctx.stroke(); });
+  ctx.fillStyle = '#7d9d8c';
+  ctx.font = '13px JetBrains Mono';
+  ctx.fillText('BC', 8, railY.bc-10);
+  ctx.fillText('RT01', 8, railY.rt1-10);
+  ctx.fillText('RT02', 8, railY.rt2-10);
+}
+
+
+function drawArrow(x0,y0,x1,y1,color,dashed){
+  ctx.save();
+  ctx.strokeStyle = color; ctx.lineWidth = 2.2;
+  if(dashed) ctx.setLineDash([5,4]);
+  ctx.beginPath(); ctx.moveTo(x0,y0); ctx.lineTo(x1,y1); ctx.stroke();
+  ctx.setLineDash([]);
+  const angle = Math.atan2(y1-y0, x1-x0);
+  ctx.beginPath(); ctx.fillStyle = color;
+  ctx.moveTo(x1,y1);
+  ctx.lineTo(x1-9*Math.cos(angle-0.4), y1-9*Math.sin(angle-0.4));
+  ctx.lineTo(x1-9*Math.cos(angle+0.4), y1-9*Math.sin(angle+0.4));
+  ctx.closePath(); ctx.fill();
+  ctx.restore();
+}
+
+
+function drawEvent(e,i){
+  const x0 = xFor(i), x1 = xFor(i)+90;
+  const fromY = railY[e.from], toY = railY[e.to];
+  const color = e.cls==='fault' ? COL.coral : (e.from==='bc' ? COL.green : e.from==='rt1' ? COL.cyan : COL.violet);
+  drawArrow(x0, fromY, x1, toY, color, e.cls==='fault');
+  ctx.fillStyle = color;
+  ctx.font = '9.5px JetBrains Mono';
+  ctx.fillText(e.role, x0-4, (fromY+toY)/2 + (fromY<toY ? -6 : 14));
+}
+
+
+function drawWaveform(count, animated){
+  drawGrid();
+  for(let i=0;i<count && i<events.length;i++) drawEvent(events[i], i);
+  if(animated){
+    const cursorX = xFor(count);
+    ctx.beginPath();
+    ctx.strokeStyle = 'rgba(255,255,255,0.4)'; ctx.setLineDash([4,4]); ctx.lineWidth = 1;
+    ctx.moveTo(cursorX,0); ctx.lineTo(cursorX,H); ctx.stroke(); ctx.setLineDash([]);
+  }
+}
+function drawStaticPreview(){ drawWaveform(events.length, false); }
+
+
+function updateHighlightAndReadout(count){
+  document.querySelectorAll('#panel-mil1553 .bit-box.active').forEach(el=>el.classList.remove('active'));
+  const e = events[count-1];
+  if(e){
+    const el = frameStrip.querySelector(`[data-idx="${count-1}"]`);
+    if(el) el.classList.add('active');
+    byteReadout.textContent = `${e.from.toUpperCase()} → ${e.to.toUpperCase()}: ${e.role} (${e.dt})`;
+  }
+}
+
+
+function animate(now){
+  if(!playing) return;
+  const elapsed = now - playStartTime;
+  const count = Math.min(events.length, Math.floor(elapsed/eventDurationMs)+1);
+  drawWaveform(count, count<events.length);
+  updateHighlightAndReadout(count);
+  if(count>=events.length){ playing = false; byteReadout.textContent = 'done'; return; }
+  requestAnimationFrame(animate);
+}
+function loop(now){ if(playing) animate(now); requestAnimationFrame(loop); }
+
+
+sendBtn.addEventListener('click', ()=>{
+  buildEvents(); updateStats();
+  playing = true; playStartTime = performance.now();
+});
+scenarioSelect.addEventListener('change', ()=>{ buildEvents(); updateStats(); if(!playing) drawStaticPreview(); });
+faultToggle.addEventListener('change', ()=>{ buildEvents(); updateStats(); if(!playing) drawStaticPreview(); });
+
+
+// init
+buildEvents();
+updateStats();
+drawStaticPreview();
 requestAnimationFrame(loop);
 
 
